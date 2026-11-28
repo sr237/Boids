@@ -21,7 +21,7 @@ class Boid{
             this.position.y=height;
         }
     }
-    align(boids){
+    cohesion(boids){
         let perceptionRadius= 50;
         let steering= createVector();
         let total = 0;
@@ -45,7 +45,7 @@ class Boid{
     }
 
     flok(boids){
-        let alignment = this.align(boids);
+        let alignment = this.cohesion(boids);
         this.acceleration = alignment;
     }
     update(){
