@@ -79,7 +79,8 @@ class Boid{
                 other.position.x,
                 other.position.y);
             if(other!= this && d<perceptionRadius){
-                steering.add(other.velocity);
+                // Cohesion points toward the neighbors' average position.
+                steering.add(other.position);
                 total++;
             }
         }
