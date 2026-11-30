@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="290" viewBox="0 0 900 290" role="img" aria-labelledby="title desc">
+  <title id="title">Three rules in a boids flock</title>
+  <desc id="desc">Three panels show a boid moving away from a close neighbor, turning toward neighbors' headings, and moving toward the center of nearby boids.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#8bd5ca"/></marker>
+    <marker id="orange" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#f6bd60"/></marker>
+  </defs>
+  <rect width="900" height="290" rx="14" fill="#20242b"/>
+  <g font-family="Arial, sans-serif" fill="#f2f4f8">
+    <g transform="translate(20 18)"><rect width="272" height="254" rx="10" fill="#292f38"/><text x="18" y="30" font-size="17" font-weight="bold">1. Separation</text><text x="18" y="52" font-size="13" fill="#bdc5d1">Move away from close neighbors</text>
+      <circle cx="138" cy="145" r="60" fill="none" stroke="#687385" stroke-dasharray="4 5"/><circle cx="115" cy="140" r="7" fill="#f6bd60"/><circle cx="150" cy="133" r="6" fill="#8bd5ca"/><circle cx="160" cy="163" r="6" fill="#8bd5ca"/><path d="M115 140 L75 120" stroke="#f6bd60" stroke-width="3" marker-end="url(#orange)"/><text x="18" y="231" font-size="12" fill="#bdc5d1">Avoid crowding</text></g>
+    <g transform="translate(314 18)"><rect width="272" height="254" rx="10" fill="#292f38"/><text x="18" y="30" font-size="17" font-weight="bold">2. Alignment</text><text x="18" y="52" font-size="13" fill="#bdc5d1">Match nearby directions</text>
+      <circle cx="138" cy="145" r="60" fill="none" stroke="#687385" stroke-dasharray="4 5"/><circle cx="107" cy="158" r="7" fill="#f6bd60"/><circle cx="158" cy="120" r="6" fill="#8bd5ca"/><circle cx="164" cy="154" r="6" fill="#8bd5ca"/><circle cx="132" cy="111" r="6" fill="#8bd5ca"/><path d="M158 120 l21 -12 M164 154 l22 -3 M132 111 l18 -14" stroke="#8bd5ca" stroke-width="2" marker-end="url(#arrow)"/><path d="M107 158 L143 139" stroke="#f6bd60" stroke-width="3" marker-end="url(#orange)"/><text x="18" y="231" font-size="12" fill="#bdc5d1">Turn toward their average heading</text></g>
+    <g transform="translate(608 18)"><rect width="272" height="254" rx="10" fill="#292f38"/><text x="18" y="30" font-size="17" font-weight="bold">3. Cohesion</text><text x="18" y="52" font-size="13" fill="#bdc5d1">Move toward nearby group</text>
+      <circle cx="138" cy="145" r="60" fill="none" stroke="#687385" stroke-dasharray="4 5"/><circle cx="103" cy="151" r="7" fill="#f6bd60"/><circle cx="157" cy="118" r="6" fill="#8bd5ca"/><circle cx="170" cy="155" r="6" fill="#8bd5ca"/><circle cx="145" cy="177" r="6" fill="#8bd5ca"/><circle cx="157" cy="150" r="5" fill="#f6bd60"/><path d="M103 151 L145 150" stroke="#f6bd60" stroke-width="3" marker-end="url(#orange)"/><text x="18" y="231" font-size="12" fill="#bdc5d1">Steer toward their center</text></g>
+  </g>
+</svg>
